@@ -82,7 +82,7 @@ install() {
     inst_script "$moddir/fips.sh" /sbin/fips.sh
     inst_simple "$moddir/fips-lib.sh" "/lib/fips-lib.sh"
 
-    inst_multiple rmmod insmod mount uname umount sed ln
+    inst_multiple rmmod insmod mount uname umount sed ln cat tail tr
     inst_multiple -o sha512hmac \
                      fipscheck \
                      /usr/libexec/libkcapi/fipscheck \
